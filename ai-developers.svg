@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="900" height="420" rx="24" fill="#eef4ff"/>
+<rect x="70" y="70" width="300" height="250" rx="18" fill="#ffffff" stroke="#4776c8" stroke-width="5"/>
+<rect x="100" y="105" width="240" height="35" rx="8" fill="#dce8ff"/>
+<rect x="100" y="165" width="175" height="14" rx="7" fill="#9bb7e8"/>
+<rect x="100" y="195" width="210" height="14" rx="7" fill="#9bb7e8"/>
+<rect x="100" y="225" width="145" height="14" rx="7" fill="#9bb7e8"/>
+<path d="M420 195 H485" stroke="#4776c8" stroke-width="8" stroke-linecap="round"/>
+<path d="M470 178 L490 195 L470 212" fill="none" stroke="#4776c8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="525" y="75" width="300" height="245" rx="24" fill="#ffffff" stroke="#4776c8" stroke-width="5"/>
+<circle cx="675" cy="155" r="48" fill="#dce8ff" stroke="#4776c8" stroke-width="5"/>
+<path d="M650 155 Q675 120 700 155 Q675 190 650 155Z" fill="#4776c8"/>
+<circle cx="675" cy="155" r="10" fill="#ffffff"/>
+<path d="M620 230 H730 M635 260 H715" stroke="#9bb7e8" stroke-width="12" stroke-linecap="round"/>
+<text x="220" y="365" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" fill="#244779">Web Development</text>
+<text x="675" y="365" font-family="Arial, sans-serif" font-size="26" text-anchor="middle" fill="#244779">Generative AI</text>
+</svg>
